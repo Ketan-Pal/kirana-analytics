@@ -6,7 +6,7 @@
 [![Database](https://img.shields.io/badge/Database-Supabase%20PostgreSQL-3ECF8E.svg)](https://supabase.com)
 [![AI Engine](https://img.shields.io/badge/AI-Google%20Gemini%20Flash-8E75C2.svg)](https://ai.google.dev/)
 [![OS Support](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS-blueviolet.svg)](#-quickstart--installation-cross-platform)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT NON-AI](https://img.shields.io/badge/License-MIT%20NON--AI-yellow.svg)](./LICENSE)
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FKetan-Pal%2Fkirana-analytics&label=Views&countColor=%23dce775&style=flat-square&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FKetan-Pal%2Fkirana-analytics)
 
 ---
@@ -509,4 +509,4 @@ If you want me to set this up for you, customize it for your product catalogue, 
 
 ## 📄 License
 
-Built for Indian Kirana Store Empowerment. Open source under the [MIT License](https://opensource.org/licenses/MIT).
+Built for Indian Kirana Store Empowerment. Licensed under the [MIT NON-AI License](./LICENSE) (based on [non-ai-licenses/NON-AI-MIT](https://github.com/non-ai-licenses/non-ai-licenses/blob/main/NON-AI-MIT)).
